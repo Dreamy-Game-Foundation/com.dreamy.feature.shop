@@ -1,5 +1,23 @@
 # Dreamy Shop
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`ShopInstaller.RegisterConfig`](Runtime/Installation/ShopInstaller.cs)
+- [`ShopInstaller.Install`](Runtime/Installation/ShopInstaller.cs)
+- [`ShopModel.GetState`](Runtime/Domain/ShopModel.cs)
+- [`ShopModel.Purchase`](Runtime/Domain/ShopModel.cs)
+- [`ShopModel.PurchaseAsync`](Runtime/Domain/ShopModel.cs)
+
+**Asmdef:** `Dreamy.Shop.UI.Integration`, `Dreamy.Shop.Runtime`.
+
+**Dependency:** `com.dreamy.core` ≥ 1.1.2, `com.dreamy.dataconfig` ≥ 0.2.0, `com.dreamy.feature.economy` ≥ 0.8.0, `com.dreamy.feature` ≥ 0.2.0, `com.dreamy.ui` ≥ 1.0.5, `com.cysharp.unitask` ≥ 2.5.10, `com.unity.nuget.newtonsoft-json` ≥ 3.2.1, `com.dreamy.feedback` ≥ 0.4.1.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 0.2.0 adds typed shortage results, optional presenter recovery with cancellation, and `Dreamy.Shop.UI.Integration` resource navigation. See Economy `Documentation~/resource-recovery.md` for composition/migration. The gateway opens/focuses a destination; it never purchases or grants.
 
 Package thuộc Dreamy Game Studio. Hướng dẫn dưới đây mô tả cấu trúc, cách cài vào project và tích hợp ở root/scene.

@@ -1,6 +1,6 @@
 {
   "name": "com.dreamy.feature.shop",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "displayName": "Dreamy Shop",
   "description": "Reusable MVP shop feature with JSON catalog configuration and atomic resource exchanges.",
   "unity": "6000.0",
@@ -16,7 +16,8 @@
     "com.dreamy.feature": "0.2.0",
     "com.dreamy.ui": "1.0.5",
     "com.cysharp.unitask": "2.5.10",
-    "com.unity.nuget.newtonsoft-json": "3.2.1"
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.dreamy.feedback": "0.4.1"
   },
   "keywords": [
     "shop",

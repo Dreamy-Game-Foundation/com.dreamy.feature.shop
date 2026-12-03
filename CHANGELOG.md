@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — AI-ready integration
+
+- Declare `com.dreamy.feedback` for self-contained runtime/sample integration.
+
 ## [0.3.0] - 2026-10-28
 
 - Add optional engine-independent `IShopPurchasePresentation`. ShopPresenter acquires its scope before purchase can mutate wallet and releases on completion, failure, cancellation or disposal; failed purchases release before shortage recovery. Legacy IShopView implementations remain compatible.
